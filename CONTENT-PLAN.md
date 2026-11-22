@@ -47,7 +47,7 @@ Festival dates verified 25 Oct: Diwali 8 Nov, Chhath main day 15 Nov, Tulsi Viva
 
 ## Week 2 (29 Oct – 4 Nov)
 - [x] diwali-wishes-ai-image-prompts — status/greeting images, business posters — Diwali 8 Nov (verified: smartpuja, dekhopanchang, hindutone) (2026-10-25)
-- [ ] gemini-kaise-use-kare — Gemini app guide in Hindi
+- [x] gemini-kaise-use-kare — Gemini app guide in Hindi (2026-11-22)
 
 ## Week 3 (5–11 Nov)
 - [x] childrens-day-ai-photo-prompts — 14 Nov (verified: drikpanchang, Wikipedia; Saturday) (2026-10-23)
@@ -127,3 +127,4 @@ Festival dates verified 25 Oct: Diwali 8 Nov, Chhath main day 15 Nov, Tulsi Viva
 - 2026-11-19: +2 posts (gemini-ai-photo-prompt-baby-kids — 16 prompts incl. child-photo safety note; birthday-ai-photo-prompts — 17 prompts + NAME/AGE placeholders; both carried over from 18 Nov); links: family page → baby-kids, AI photo editing pillar → birthday + baby-kids. old-photo-restore-ai-prompt and gemini-ai-photo-prompt-bike-car deferred to 20 Nov by the 2/day cap. GSC still not connected.
 - 2026-11-20: +2 posts (old-photo-restore-ai-prompt — 15 restore/colourise prompts + AI-guesswork note; gemini-ai-photo-prompt-bike-car — 16 bike/car prompts, no brand names or logos, helmet/safety note; both carried over from 19 Nov); links: retro-vintage page → old photo restore, for-boy page → bike-car. gemini-ai-photo-prompt-3d-figure and text-se-ai-video-kaise-banaye deferred to 21 Nov by the 2/day cap. GSC still not connected.
 - 2026-11-21: +2 posts (gemini-ai-photo-prompt-3d-figure — 16 figurine/3D cartoon/clay/miniature/poster prompts, trend badge, no toy-brand or studio names; text-se-ai-video-kaise-banaye — text-to-video guide with 6-part prompt formula and 8 prompts, fictional characters only; both carried over from 20 Nov); links: nano-banana page → 3D figure, ai-video-kaise-banaye → text-se guide. gemini-kaise-use-kare and gemini-ai-photo-prompt-sad-attitude deferred to 22 Nov by the 2/day cap. GSC still not connected.
+- 2026-11-22: +2 posts (gemini-kaise-use-kare — Hindi Gemini guide: setup, Hindi/voice/photo use, photo editing steps, 8 prompts, safety; gemini-ai-photo-prompt-sad-attitude — 16 sad boy/girl/sad love/attitude prompts, Tele-MANAS 14416 note, no brand logos; both carried over from 21 Nov); links: chatgpt-kaise-use-kare → Gemini guide, for-boy page → sad-attitude. chatgpt-vs-gemini-hindi and ai-se-resume-kaise-banaye deferred to 23 Nov by the 2/day cap. GSC still not connected.

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-11-22",
  "cadence": "2 posts/day, published by the daily scheduled run at 06:47 IST",
  "rules": [
   "Festival pages go live 3–5 weeks (21–35 days) before the festival; never later than 10 days; verify dates with 2 sources",
@@ -278,7 +278,9 @@
    "sd": null,
    "priority": "P2",
    "reason": "Hub support page; 'google gemini ai photo editing prompts how to use' autocomplete. Deferred 21 Nov by the 2/day cap (overdue 20 Nov rows went first); picks up as overdue on 22 Nov.",
-   "status": "scheduled"
+   "status": "published",
+   "published_date": "2026-11-22",
+   "url": "https://aiprompthindii.netlify.app/gemini-kaise-use-kare/"
   },
   {
    "date": "2026-11-21",
@@ -289,7 +291,9 @@
    "sd": null,
    "priority": "P2",
    "reason": "Autocomplete: sad, sad boy, sad love, attitude (Ubersuggest IN, 10 Nov 2026). Deferred 21 Nov by the 2/day cap (overdue 20 Nov rows went first); picks up as overdue on 22 Nov.",
-   "status": "scheduled"
+   "status": "published",
+   "published_date": "2026-11-22",
+   "url": "https://aiprompthindii.netlify.app/gemini-ai-photo-prompt-sad-attitude/"
   },
   {
    "date": "2026-11-22",
@@ -299,7 +303,7 @@
    "volume": null,
    "sd": null,
    "priority": "P3",
-   "reason": "Comparison guide; supports ChatGPT page.",
+   "reason": "Comparison guide; supports ChatGPT page. Deferred 22 Nov by the 2/day cap (overdue 21 Nov P2 rows went first); picks up as overdue on 23 Nov.",
    "status": "scheduled"
   },
   {
@@ -310,7 +314,7 @@
    "volume": null,
    "sd": null,
    "priority": "P3",
-   "reason": "Student/job seeker how-to.",
+   "reason": "Student/job seeker how-to. Deferred 22 Nov by the 2/day cap (overdue 21 Nov P2 rows went first); picks up as overdue on 23 Nov.",
    "status": "scheduled"
   },
   {
